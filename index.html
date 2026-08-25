@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شريف أبو أحمد - PERSONAL SITE</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Georgia', 'Traditional Arabic', serif;
+    background: #f4f3f0;
+    color: #1a1a1a;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .container {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  /* Top bar */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+  }
+
+  .topbar-title {
+    letter-spacing: 3px;
+    font-size: 15px;
+    text-transform: uppercase;
+  }
+
+  .topbar-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .pill {
+    border: 1.5px solid #1a1a1a;
+    border-radius: 30px;
+    padding: 8px 16px;
+    font-size: 14px;
+    background: #fff;
+  }
+
+  .toggle {
+    width: 55px;
+    height: 30px;
+    border-radius: 30px;
+    background: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 4px;
+  }
+
+  .toggle-circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+  }
+
+  .icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    font-size: 18px;
+  }
+
+  hr {
+    border: none;
+    border-top: 1.5px solid #1a1a1a;
+    margin: 10px 0 30px;
+  }
+
+  /* Avatar */
+  .avatar-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+
+  .avatar {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    border: 2px solid #1a1a1a;
+    background: #eceae5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: #1a1a1a;
+  }
+
+  .hi-im {
+    text-align: center;
+    letter-spacing: 4px;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 8px;
+  }
+
+  .hi-im::before, .hi-im::after {
+    content: "—";
+    margin: 0 12px;
+    color: #999;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 46px;
+    font-weight: 900;
+    margin-bottom: 18px;
+  }
+
+  .bio {
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    padding: 0 10px;
+  }
+
+  .section-title {
+    letter-spacing: 3px;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin: 35px 0 18px;
+  }
+
+  /* Link cards */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  .link-card {
+    border: 1.5px solid #1a1a1a;
+    border-radius: 20px;
+    background: #fff;
+    padding: 30px 10px;
+    text-align: center;
+    text-decoration: none;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    transition: transform 0.15s ease;
+  }
+
+  .link-card:active {
+    transform: scale(0.97);
+  }
+
+  .link-card.dark {
+    background: #1a1a1a;
+    color: #fff;
+  }
+
+  .link-icon {
+    font-size: 28px;
+  }
+
+  .link-label {
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-transform: uppercase;
+  }
+
+  /* Skills */
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .skill-chip {
+    border: 1.5px solid #1a1a1a;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 14px;
+    background: #fff;
+  }
+
+  .phone-row {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    direction: ltr;
+    color: #333;
+  }
+
+  .footer {
+    text-align: center;
+    margin: 45px 0 15px;
+    font-size: 12px;
+    color: #999;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="topbar">
+    <div class="topbar-title">PERSONAL·SITE</div>
+    <div class="topbar-actions">
+      <div class="pill">العربية</div>
+      <div class="toggle"><div class="toggle-circle">☀️</div></div>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="avatar-wrap">
+    <div class="avatar">SA</div>
+  </div>
+
+  <div class="hi-im">HI, I'M</div>
+  <h1>شريف</h1>
+
+  <div class="bio">
+    مدير أمن إداري في شركة إيكوباك
+  </div>
+
+  <div class="section-title">CONNECT WITH ME</div>
+  <div class="grid">
+
+    <a class="link-card" href="https://wa.me/201000442617" target="_blank">
+      <div class="link-icon">💬</div>
+      <div class="link-label">WHATSAPP</div>
+    </a>
+
+    <a class="link-card" href="https://www.instagram.com/sherifaboahmed82" target="_blank">
+      <div class="link-icon">📷</div>
+      <div class="link-label">INSTAGRAM</div>
+    </a>
+
+    <a class="link-card dark" href="https://www.tiktok.com/@sherifahmd00" target="_blank">
+      <div class="link-icon">🎵</div>
+      <div class="link-label">TIKTOK</div>
+    </a>
+
+    <a class="link-card" href="https://www.facebook.com/share/1C3V4AoMNU/" target="_blank">
+      <div class="link-icon">📘</div>
+      <div class="link-label">FACEBOOK</div>
+    </a>
+
+  </div>
+
+  <div class="section-title">SKILLS</div>
+  <div class="skills">
+    <div class="skill-chip">MS Excel</div>
+    <div class="skill-chip">MS Word</div>
+    <div class="skill-chip">MS Windows</div>
+    <div class="skill-chip">Arabic (Native)</div>
+    <div class="skill-chip">English</div>
+    <div class="skill-chip">Team Work</div>
+    <div class="skill-chip">Fast Learner</div>
+    <div class="skill-chip">Internet Navigation</div>
+  </div>
+
+  <div class="phone-row">01000442617</div>
+
+  <div class="footer">© PERSONAL SITE</div>
+
+</div>
+
+</body>
+</html>
