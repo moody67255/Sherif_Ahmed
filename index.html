@@ -1,295 +1,336 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>شريف أبو أحمد - PERSONAL SITE</title>
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  body {
-    font-family: 'Georgia', 'Traditional Arabic', serif;
-    background: #f4f3f0;
-    color: #1a1a1a;
-    min-height: 100vh;
-    padding: 20px;
-  }
+    <title>Sherif Ahmed | Personal Portfolio</title>
 
-  .container {
-    max-width: 480px;
-    margin: 0 auto;
-  }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-  /* Top bar */
-  .topbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 18px 0;
-  }
+        body {
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f7fb;
+            color: #222;
+            display: flex;
+            justify-content: center;
+            padding: 50px 20px;
+        }
 
-  .topbar-title {
-    letter-spacing: 3px;
-    font-size: 15px;
-    text-transform: uppercase;
-  }
+        .container {
+            width: 100%;
+            max-width: 850px;
+            text-align: center;
+        }
 
-  .topbar-actions {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-  }
+        /* HEADER */
 
-  .pill {
-    border: 1.5px solid #1a1a1a;
-    border-radius: 30px;
-    padding: 8px 16px;
-    font-size: 14px;
-    background: #fff;
-  }
+        .profile h1 {
+            font-size: 42px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            color: #222;
+        }
 
-  .toggle {
-    width: 55px;
-    height: 30px;
-    border-radius: 30px;
-    background: #1a1a1a;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    padding: 4px;
-  }
+        .profile p {
+            color: #777;
+            font-size: 16px;
+            letter-spacing: 1px;
+            margin-bottom: 45px;
+        }
 
-  .toggle-circle {
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 12px;
-  }
+        .section-title {
+            font-size: 14px;
+            letter-spacing: 4px;
+            margin-bottom: 22px;
+            color: #555;
+            font-weight: bold;
+        }
 
-  .icon-btn {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 1.5px solid #1a1a1a;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #fff;
-    font-size: 18px;
-  }
+        /* SOCIAL CARDS */
 
-  hr {
-    border: none;
-    border-top: 1.5px solid #1a1a1a;
-    margin: 10px 0 30px;
-  }
+        .social-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            max-width: 650px;
+            margin: auto;
+        }
 
-  /* Avatar */
-  .avatar-wrap {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 30px;
-  }
+        .social-card {
+            height: 125px;
+            border: 1.5px solid #bfc0d0;
+            border-radius: 20px;
+            background: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: #555;
+            cursor: pointer;
 
-  .avatar {
-    width: 210px;
-    height: 210px;
-    border-radius: 50%;
-    border: 2px solid #1a1a1a;
-    background: #eceae5;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 60px;
-    font-weight: bold;
-    letter-spacing: 4px;
-    color: #1a1a1a;
-  }
+            transition:
+                background 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+        }
 
-  .hi-im {
-    text-align: center;
-    letter-spacing: 4px;
-    font-size: 14px;
-    text-transform: uppercase;
-    color: #555;
-    margin-bottom: 8px;
-  }
+        .social-card:hover {
+            transform: translateY(-5px);
+            border-color: #7c3aed;
+            box-shadow: 0 10px 25px rgba(124, 58, 237, 0.18);
+        }
 
-  .hi-im::before, .hi-im::after {
-    content: "—";
-    margin: 0 12px;
-    color: #999;
-  }
+        .social-card.active {
+            background: linear-gradient(135deg, #6d28d9, #9333ea);
+            border-color: #7c3aed;
+            color: white;
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.35);
+            transform: translateY(-3px);
+        }
 
-  h1 {
-    text-align: center;
-    font-size: 46px;
-    font-weight: 900;
-    margin-bottom: 18px;
-  }
+        .icon {
+            width: 30px;
+            height: 30px;
+            font-size: 28px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
 
-  .bio {
-    text-align: center;
-    font-size: 18px;
-    color: #333;
-    line-height: 1.7;
-    margin-bottom: 30px;
-    padding: 0 10px;
-  }
+        .social-name {
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
 
-  .section-title {
-    letter-spacing: 3px;
-    font-size: 14px;
-    text-transform: uppercase;
-    margin: 35px 0 18px;
-  }
+        /* SKILLS */
 
-  /* Link cards */
-  .grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-  }
+        .skills-section {
+            margin-top: 45px;
+        }
 
-  .link-card {
-    border: 1.5px solid #1a1a1a;
-    border-radius: 20px;
-    background: #fff;
-    padding: 30px 10px;
-    text-align: center;
-    text-decoration: none;
-    color: #1a1a1a;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-    transition: transform 0.15s ease;
-  }
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            max-width: 700px;
+            margin: auto;
+        }
 
-  .link-card:active {
-    transform: scale(0.97);
-  }
+        .skill {
+            background: white;
+            border: 1px solid #c9c9d5;
+            border-radius: 30px;
+            padding: 11px 18px;
+            font-size: 13px;
+            color: #555;
+            transition: 0.25s ease;
+            cursor: default;
+        }
 
-  .link-card.dark {
-    background: #1a1a1a;
-    color: #fff;
-  }
+        .skill:hover {
+            background: #7c3aed;
+            color: white;
+            border-color: #7c3aed;
+            transform: translateY(-3px);
+        }
 
-  .link-icon {
-    font-size: 28px;
-  }
+        /* FOOTER */
 
-  .link-label {
-    letter-spacing: 2px;
-    font-size: 13px;
-    text-transform: uppercase;
-  }
+        footer {
+            margin-top: 50px;
+            color: #999;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
 
-  /* Skills */
-  .skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 10px;
-  }
+        /* MOBILE */
 
-  .skill-chip {
-    border: 1.5px solid #1a1a1a;
-    border-radius: 30px;
-    padding: 8px 18px;
-    font-size: 14px;
-    background: #fff;
-  }
+        @media (max-width: 600px) {
 
-  .phone-row {
-    text-align: center;
-    margin-top: 30px;
-    font-size: 16px;
-    letter-spacing: 1px;
-    direction: ltr;
-    color: #333;
-  }
+            body {
+                padding: 35px 15px;
+            }
 
-  .footer {
-    text-align: center;
-    margin: 45px 0 15px;
-    font-size: 12px;
-    color: #999;
-    letter-spacing: 1px;
-  }
-</style>
+            .profile h1 {
+                font-size: 34px;
+            }
+
+            .profile p {
+                font-size: 14px;
+            }
+
+            .social-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+
+            .social-card {
+                height: 110px;
+            }
+
+            .social-name {
+                font-size: 11px;
+                letter-spacing: 2px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-<div class="container">
+    <div class="container">
 
-  <div class="topbar">
-    <div class="topbar-title">PERSONAL·SITE</div>
-    <div class="topbar-actions">
-      <div class="pill">العربية</div>
-      <div class="toggle"><div class="toggle-circle">☀️</div></div>
+        <!-- PROFILE -->
+
+        <div class="profile">
+            <h1>Sherif Ahmed</h1>
+
+            <p>
+                Translator &nbsp;|&nbsp; Personal Portfolio
+            </p>
+        </div>
+
+
+        <!-- SOCIAL MEDIA -->
+
+        <h2 class="section-title">
+            CONNECT WITH ME
+        </h2>
+
+        <div class="social-grid">
+
+            <!-- INSTAGRAM -->
+            <a
+                class="social-card"
+                href="https://instagram.com/"
+                target="_blank"
+            >
+                <div class="icon">◎</div>
+                <div class="social-name">INSTAGRAM</div>
+            </a>
+
+
+            <!-- WHATSAPP -->
+            <a
+                class="social-card"
+                href="https://wa.me/"
+                target="_blank"
+            >
+                <div class="icon">◉</div>
+                <div class="social-name">WHATSAPP</div>
+            </a>
+
+
+            <!-- FACEBOOK -->
+            <a
+                class="social-card"
+                href="https://facebook.com/"
+                target="_blank"
+            >
+                <div class="icon">f</div>
+                <div class="social-name">FACEBOOK</div>
+            </a>
+
+
+            <!-- TIKTOK -->
+            <a
+                class="social-card"
+                href="https://tiktok.com/"
+                target="_blank"
+            >
+                <div class="icon">♪</div>
+                <div class="social-name">TIKTOK</div>
+            </a>
+
+        </div>
+
+
+        <!-- SKILLS -->
+
+        <div class="skills-section">
+
+            <h2 class="section-title">
+                SKILLS
+            </h2>
+
+            <div class="skills">
+
+                <span class="skill">
+                    Arabic (Native)
+                </span>
+
+                <span class="skill">
+                    English (C1)
+                </span>
+
+                <span class="skill">
+                    Spanish (C1)
+                </span>
+
+                <span class="skill">
+                    MS Windows
+                </span>
+
+                <span class="skill">
+                    MS Word
+                </span>
+
+                <span class="skill">
+                    MS Excel
+                </span>
+
+                <span class="skill">
+                    Translation
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <footer>
+            © 2026 Sherif Ahmed. All Rights Reserved.
+        </footer>
+
     </div>
-  </div>
 
-  <hr>
 
-  <div class="avatar-wrap">
-    <div class="avatar">SA</div>
-  </div>
+    <script>
 
-  <div class="hi-im">HI, I'M</div>
-  <h1>شريف</h1>
+        // Make the card turn purple when clicked
 
-  <div class="bio">
-    مدير أمن إداري في شركة إيكوباك
-  </div>
+        const cards = document.querySelectorAll(".social-card");
 
-  <div class="section-title">CONNECT WITH ME</div>
-  <div class="grid">
+        cards.forEach(card => {
 
-    <a class="link-card" href="https://wa.me/201000442617" target="_blank">
-      <div class="link-icon">💬</div>
-      <div class="link-label">WHATSAPP</div>
-    </a>
+            card.addEventListener("click", function() {
 
-    <a class="link-card" href="https://www.instagram.com/sherifaboahmed82" target="_blank">
-      <div class="link-icon">📷</div>
-      <div class="link-label">INSTAGRAM</div>
-    </a>
+                // Remove purple from all cards
+                cards.forEach(item => {
+                    item.classList.remove("active");
+                });
 
-    <a class="link-card dark" href="https://www.tiktok.com/@sherifahmd00" target="_blank">
-      <div class="link-icon">🎵</div>
-      <div class="link-label">TIKTOK</div>
-    </a>
+                // Make the clicked card purple
+                this.classList.add("active");
 
-    <a class="link-card" href="https://www.facebook.com/share/1C3V4AoMNU/" target="_blank">
-      <div class="link-icon">📘</div>
-      <div class="link-label">FACEBOOK</div>
-    </a>
+            });
 
-  </div>
+        });
 
-  <div class="section-title">SKILLS</div>
-  <div class="skills">
-    <div class="skill-chip">MS Excel</div>
-    <div class="skill-chip">MS Word</div>
-    <div class="skill-chip">MS Windows</div>
-    <div class="skill-chip">Arabic (Native)</div>
-    <div class="skill-chip">English</div>
-    <div class="skill-chip">Team Work</div>
-    <div class="skill-chip">Fast Learner</div>
-    <div class="skill-chip">Internet Navigation</div>
-  </div>
-
-  <div class="phone-row">01000442617</div>
-
-  <div class="footer">© PERSONAL SITE</div>
-
-</div>
+    </script>
 
 </body>
 </html>
